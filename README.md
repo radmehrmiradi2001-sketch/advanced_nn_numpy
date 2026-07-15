@@ -28,12 +28,6 @@ python -m pip install -e ".[dev]"
 numpy-nn-demo --epochs 1000 --seed 42
 ```
 
-The original filename remains a compatible launcher:
-
-```bash
-python advanced_nn_numpy.py --epochs 1000
-```
-
 ## Python API
 
 ```python
